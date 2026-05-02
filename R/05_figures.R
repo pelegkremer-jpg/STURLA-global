@@ -98,45 +98,144 @@ cat("Loaded", nrow(class_temp_stats), "major classes,",
     nrow(class_stats_city_level), "city-level classes\n\n")
 
 # ============================================================================
-# FIGURE 1 - Global structure patterns
+# FIGURE 1 - Global structure patterns (3 panels: world map + rank + comp)
 # ============================================================================
 cat("Figure 1: Global structure patterns...\n")
+suppressPackageStartupMessages({
+  library(sf); library(rnaturalearth); library(ggrepel)
+})
+
+# --- PANEL A: World map of dominant STURLA class per city ---
+city_summary <- df %>%
+  group_by(city_id, city_name, country, region, city_lat, city_lon) %>%
+  summarize(
+    n_cells = n(),
+    dominant_class = names(sort(table(sturla_class), decreasing = TRUE))[1],
+    .groups = "drop"
+  )
+
+dominant_class_counts <- city_summary %>% count(dominant_class, sort = TRUE)
+top_dominant <- dominant_class_counts %>% slice_head(n = 8) %>% pull(dominant_class)
+
+city_summary <- city_summary %>%
+  mutate(dominant_display = factor(
+    ifelse(dominant_class %in% top_dominant, dominant_class, "Other"),
+    levels = c(top_dominant, "Other")
+  ))
+
+class_colors_map <- c(
+  setNames(
+    c("#1E88E5", "#43A047", "#8E24AA", "#FDD835",
+      "#00ACC1", "#7CB342", "#26A69A", "#FF8F00")[seq_along(top_dominant)],
+    top_dominant
+  ),
+  "Other" = "#BDBDBD"
+)
+
+world <- ne_countries(scale = "medium", returnclass = "sf")
+
+fig1a <- ggplot() +
+  geom_sf(data = world, fill = "gray95", color = "gray70", linewidth = 0.1) +
+  geom_point(data = city_summary,
+             aes(x = city_lon, y = city_lat, color = dominant_display),
+             size = 0.5, alpha = 0.8) +
+  scale_color_manual(values = class_colors_map, name = "Dominant class", drop = FALSE) +
+  coord_sf(xlim = c(-180, 180), ylim = c(-60, 85), expand = FALSE) +
+  labs(title = "Geographic distribution of dominant STURLA classes",
+       subtitle = paste0(format(n_distinct(city_summary$city_id), big.mark = ","),
+                         " urban areas in ",
+                         n_distinct(city_summary$country), " countries")) +
+  theme_pub() +
+  theme(axis.title = element_blank(),
+        axis.text = element_blank(),
+        axis.ticks = element_blank(),
+        panel.grid = element_blank(),
+        legend.position = "bottom",
+        legend.key.size = unit(0.3, "cm"),
+        legend.text = element_text(size = 7),
+        legend.spacing.x = unit(0.1, "cm"),
+        plot.margin = margin(2, 2, 2, 2)) +
+  guides(color = guide_legend(nrow = 2, override.aes = list(size = 2.5, alpha = 1)))
+
+# --- PANEL B: Rank-abundance ---
+top5 <- global_class_dist %>% filter(rank <= 5)
 
 fig1b <- ggplot(global_class_dist, aes(x = rank, y = pct)) +
   geom_line(color = "steelblue", linewidth = 1) +
   geom_point(data = global_class_dist %>% filter(rank <= 30),
              aes(color = cumulative_pct <= 90), size = 2) +
+  geom_text_repel(data = top5, aes(label = sturla_class),
+                  size = 3, nudge_x = 0.15, nudge_y = 1,
+                  segment.size = 0.3, segment.color = "gray50",
+                  min.segment.length = 0, box.padding = 0.3) +
   geom_hline(yintercept = 1, linetype = "dashed", color = "gray50") +
   geom_vline(xintercept = n_classes_90, linetype = "dotted", color = "red") +
-  scale_color_manual(values = c("TRUE" = "steelblue", "FALSE" = "gray70"), name = "") +
+  annotate("text", x = n_classes_90 + 5, y = 15,
+           label = paste0(n_classes_90, " classes\n= 90% area"),
+           color = "red", hjust = 0, size = 3) +
+  scale_color_manual(values = c("TRUE" = "steelblue", "FALSE" = "gray70"), guide = "none") +
   scale_x_log10() +
-  labs(x = "Class rank (log)", y = "% of total area",
-       title = "STURLA class distribution",
-       subtitle = paste0(n_classes_90, " classes account for 90% of global urban area")) +
-  theme_pub()
+  labs(x = "Class rank", y = "Percentage of total area (%)",
+       title = "Rank-abundance distribution") +
+  theme_pub() +
+  theme(plot.margin = margin(5, 5, 5, 5))
 
-top_classes <- global_class_dist %>% slice_head(n = min(27, nrow(global_class_dist)))
-top_comp <- df %>%
-  filter(sturla_class %in% top_classes$sturla_class) %>%
+# --- PANEL C: Composition of top-27 classes (two-tone: defining vs subthreshold) ---
+component_colors_gray <- c(
+  "T" = "#C8D6C8", "G" = "#D8E8D8", "B" = "#E8DED4", "W" = "#C8D0E8",
+  "P" = "#D0D0D0", "L" = "#E8E0C0", "M" = "#E8D8C0", "H" = "#E8D0C8"
+)
+
+top27_classes <- global_class_dist %>%
+  filter(rank <= n_classes_90) %>% pull(sturla_class)
+
+top27_comp <- df %>%
+  filter(sturla_class %in% top27_classes) %>%
   group_by(sturla_class) %>%
-  summarize(across(c(T, G, B, W, P, L, M, H), mean), .groups = "drop") %>%
+  summarize(across(c(T, G, B, W, P, L, M, H), mean), .groups = "drop")
+
+top27_long <- top27_comp %>%
   pivot_longer(cols = c(T, G, B, W, P, L, M, H),
                names_to = "component", values_to = "fraction") %>%
-  mutate(sturla_class = factor(sturla_class, levels = top_classes$sturla_class),
-         component = factor(component, levels = c("T","G","B","W","P","L","M","H")))
+  mutate(
+    is_defining = mapply(function(cls, comp) grepl(comp, cls, fixed = TRUE),
+                         sturla_class, component),
+    fill_category = paste(component, ifelse(is_defining, "defining", "subthreshold"), sep = "_")
+  )
 
-fig1c <- ggplot(top_comp, aes(x = sturla_class, y = fraction * 100, fill = component)) +
-  geom_col(position = "stack") +
-  scale_fill_manual(values = component_colors, name = "Component") +
-  labs(x = "STURLA class (ordered by global prevalence)",
-       y = "Mean fractional cover (%)",
-       title = "Composition of 27 most prevalent classes") +
+class_order <- global_class_dist %>%
+  filter(sturla_class %in% top27_classes) %>%
+  arrange(rank) %>% pull(sturla_class)
+
+top27_long$sturla_class <- factor(top27_long$sturla_class, levels = class_order)
+top27_long$component <- factor(top27_long$component,
+                               levels = c("T","G","B","W","P","L","M","H"))
+
+fill_colors <- c()
+for (comp in c("T","G","B","W","P","L","M","H")) {
+  fill_colors[paste0(comp, "_defining")]     <- component_colors[comp]
+  fill_colors[paste0(comp, "_subthreshold")] <- component_colors_gray[comp]
+}
+
+fig1c <- ggplot(top27_long, aes(x = sturla_class, y = fraction * 100,
+                                fill = fill_category)) +
+  geom_col(position = "stack", color = NA) +
+  scale_fill_manual(values = fill_colors, guide = "none") +
+  labs(x = "STURLA Class", y = "Mean Cover (%)",
+       title = paste0("Top ", n_classes_90, " classes (90% of area)"),
+       subtitle = "Saturated = defining (>=5%); faded = sub-threshold") +
   theme_pub() +
-  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+  theme(axis.text.x = element_text(angle = 45, hjust = 1, size = 6),
+        plot.subtitle = element_text(size = 8, color = "gray40"),
+        plot.title = element_text(size = 10),
+        panel.grid.major.x = element_blank(),
+        plot.margin = margin(5, 5, 5, 5))
 
-fig1 <- fig1b / fig1c + plot_annotation(tag_levels = 'a')
+fig1 <- fig1a / (fig1b + fig1c) +
+  plot_layout(heights = c(0.9, 1)) +
+  plot_annotation(tag_levels = 'a')
 ggsave(file.path(config$output_folder, "main", "Fig1_Global_Structure.png"),
-       fig1, width = config$fig_width_full, height = 8, dpi = config$fig_dpi)
+       fig1, width = config$fig_width_full, height = 9, dpi = config$fig_dpi)
 
 # ============================================================================
 # FIGURE 2 - Structural diversity
@@ -173,9 +272,19 @@ fig2c <- ggplot(city_diversity,
   labs(x = NULL, y = "Shannon diversity", title = "Diversity by region") +
   theme_pub() + theme(legend.position = "none")
 
-fig2 <- (fig2a | fig2b) / fig2c + plot_annotation(tag_levels = 'a')
+# Layout: B big on top (full width), A and C small side-by-side bottom
+fig2_design <- "
+BBBB
+BBBB
+BBBB
+AACC
+AACC
+"
+fig2 <- fig2a + fig2b + fig2c +
+  plot_layout(design = fig2_design) +
+  plot_annotation(tag_levels = 'a')
 ggsave(file.path(config$output_folder, "main", "Fig2_Diversity.png"),
-       fig2, width = config$fig_width_full, height = 8, dpi = config$fig_dpi)
+       fig2, width = config$fig_width_full, height = 9, dpi = config$fig_dpi)
 
 # ============================================================================
 # FIGURE 3 - Temperature signatures
@@ -293,10 +402,9 @@ fig5a <- ggplot(tree_pairs,
   scale_fill_manual(values = c("TRUE" = "#8B4513", "FALSE" = "#228B22"),
                     guide = "none") +
   coord_flip() +
-  labs(x = "Base class", y = "Temperature change with trees added (C)",
-       title = "Tree-presence temperature effect by base class",
-       subtitle = sprintf("Mean: %.2f C cooling (red dotted)",
-                          mean(tree_pairs$tree_effect))) +
+  labs(x = "Base class", y = "Temperature change (°C)",
+       title = "Tree Effects",
+       subtitle = sprintf("Mean: %.1f°C cooling", mean(tree_pairs$tree_effect))) +
   theme_pub()
 
 # Building height combined plot (h + m)
@@ -317,13 +425,16 @@ fig5b <- ggplot(height_effects,
                                "Add Midrise (L->LM)"  = "#FFA500"),
                     name = NULL) +
   coord_flip() +
-  labs(x = "Base class", y = "Temperature change (C)",
-       title = "Building-height temperature effect by base class") +
+  labs(x = NULL, y = "Temperature change (°C)",
+       title = "Building Height Effects") +
   theme_pub()
 
-fig5 <- fig5a / fig5b + plot_annotation(tag_levels = 'a')
+# Side-by-side layout
+fig5 <- fig5a | fig5b
+fig5 <- fig5 + plot_annotation(tag_levels = 'a') &
+  theme(plot.tag = element_text(face = "bold", size = 11))
 ggsave(file.path(config$output_folder, "main", "Fig5_Component_Effects.png"),
-       fig5, width = config$fig_width_full, height = 10, dpi = config$fig_dpi)
+       fig5, width = config$fig_width_full, height = 6, dpi = config$fig_dpi)
 
 # ============================================================================
 # EXTENDED FIG 1 - Regional rank-abundance
