@@ -1,0 +1,32 @@
+# R
+.Rhistory
+.RData
+.Rapp.history
+.Rproj.user/
+*.Rproj
+*.Rcheck/
+
+# Rdata caches
+*.rds
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Project-specific: don't commit data or output
+data/*.csv
+data/*.tsv
+data/*.tif
+data/*.tiff
+output/
+!data/README.md
+!output/README.md
+
+# Keep the structure even if the folders are empty
+!data/.gitkeep
+!output/.gitkeep

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the manuscript below."
+title: "STURLA Global: Code companion"
+authors:
+  - family-names: "Kremer"
+    given-names: "Peleg"
+    affiliation: "Department of Geography and the Environment, Villanova University"
+    orcid: "https://orcid.org/0000-0001-6844-5557"
+type: software
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Kremer"
+      given-names: "Peleg"
+      affiliation: "Department of Geography and the Environment, Villanova University"
+      orcid: "https://orcid.org/0000-0001-6844-5557"
+  title: "Scaling urban structure-temperature analysis: Global application of the STURLA classification to 11,214 urban areas"
+  year: 2026
+  journal: "City and Environment Interactions"
+  status: "submitted"
