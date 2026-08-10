@@ -1,0 +1,94 @@
+city_id,city_name,country,region,climate,population,n_cells,n_valid_lst,pct_valid
+Air Molek I_Indonesia,Air Molek I,Indonesia,Eastern and South-Eastern Asia,Tropical,73679.83028,52,7,13.5
+Attingal_India,Attingal,India,Central and Southern Asia,Tropical,277675.0129,306,108,35.3
+Bagelen_Indonesia,Bagelen,Indonesia,Eastern and South-Eastern Asia,Tropical,126294.2334,139,25,18
+Baishui_China,Baishui,China,Eastern and South-Eastern Asia,Temperate,65870.98701,62,9,14.5
+Baracoa_Cuba,Baracoa,Cuba,Latin America and the Caribbean,Tropical,67035.44259,61,30,49.2
+Batu Pahat_Malaysia,Batu Pahat,Malaysia,Eastern and South-Eastern Asia,Tropical,148438.5671,164,74,45.1
+Belovo_Russia,Belovo,Russia,Europe,Continental,54269.23663,106,25,23.6
+Blantyre_Malawi,Blantyre,Malawi,Sub-Saharan Africa,Tropical,941888.0305,803,273,34
+Bratsk_Russia,Bratsk,Russia,Europe,Continental,80230.83354,154,49,31.8
+Buntok_Indonesia,Buntok,Indonesia,Eastern and South-Eastern Asia,Tropical,69515.7435,36,12,33.3
+Chengguan_China,Chengguan,China,Eastern and South-Eastern Asia,Temperate,197761.9827,94,10,10.6
+Chimoio_Mozambique,Chimoio,Mozambique,Sub-Saharan Africa,Tropical,519720.7068,277,108,39
+Chinhoyi_Zimbabwe,Chinhoyi,Zimbabwe,Sub-Saharan Africa,Tropical,100652.2773,96,19,19.8
+Chiure-Sede_Mozambique,Chiure-Sede,Mozambique,Sub-Saharan Africa,Tropical,54336.48652,33,4,12.1
+Chongdan_North Korea,Chongdan,North Korea,Eastern and South-Eastern Asia,Temperate,94797.437,26,5,19.2
+Ciego de Ávila_Cuba,Ciego de Ávila,Cuba,Latin America and the Caribbean,Tropical,114508.0893,92,37,40.2
+Conghua_China,Conghua,China,Eastern and South-Eastern Asia,Subtropical,224453.8715,163,66,40.5
+Daliyat al-Karmel_Israel,Daliyat al-Karmel,Israel,Northern Africa and Western Asia,Subtropical,50608.13404,1477,164,11.1
+Deyang_China,Deyang,China,Eastern and South-Eastern Asia,Subtropical,810107.1321,411,187,45.5
+Dondo_Mozambique,Dondo,Mozambique,Sub-Saharan Africa,Tropical,77491.64274,66,8,12.1
+Durban_South Africa,Durban,South Africa,Sub-Saharan Africa,Subtropical,3270867.743,3779,1697,44.9
+Duri_Indonesia,Duri,Indonesia,Eastern and South-Eastern Asia,Tropical,327220.1214,186,78,41.9
+Fuping County_China,Fuping County,China,Eastern and South-Eastern Asia,Subtropical,67707.08597,78,15,19.2
+Gostivar_North Macedonia,Gostivar,North Macedonia,Europe,Temperate,50728.96139,64,22,34.4
+Guanghan_China,Guanghan,China,Eastern and South-Eastern Asia,Subtropical,165131.5486,402,73,18.2
+Haifa_Israel,Haifa,Israel,Northern Africa and Western Asia,Subtropical,449587.6295,591,265,44.8
+Honiara_Solomon Islands,Honiara,Solomon Islands,Oceania,Tropical,137201.4211,149,70,47
+Huyi_China,Huyi,China,Eastern and South-Eastern Asia,Subtropical,112407.0387,218,28,12.8
+Imishli_Azerbaijan,Imishli,Azerbaijan,Northern Africa and Western Asia,Temperate,61804.97566,63,2,3.2
+Irkutsk_Russia,Irkutsk,Russia,Europe,Continental,434849.2025,657,295,44.9
+Kadoma_Zimbabwe,Kadoma,Zimbabwe,Sub-Saharan Africa,Tropical,88656.31313,71,8,11.3
+Kafr Yasif_Israel,Kafr Yasif,Israel,Northern Africa and Western Asia,Subtropical,65192.97441,65,22,33.8
+Kalisz_Poland,Kalisz,Poland,Europe,Continental,82184.77645,171,57,33.3
+Kerch_Ukraine,Kerch,Ukraine,Europe,Temperate,77377.16865,161,66,41
+Kluang_Malaysia,Kluang,Malaysia,Eastern and South-Eastern Asia,Tropical,157235.973,158,40,25.3
+Kotabumi_Indonesia,Kotabumi,Indonesia,Eastern and South-Eastern Asia,Tropical,193831.551,133,6,4.5
+Kwekwe_Zimbabwe,Kwekwe,Zimbabwe,Sub-Saharan Africa,Tropical,134107.4783,162,55,34
+Larnaca_Cyprus,Larnaca,Cyprus,Northern Africa and Western Asia,Subtropical,73504.02533,145,28,19.3
+Limassol_Cyprus,Limassol,Cyprus,Northern Africa and Western Asia,Subtropical,191160.9324,300,75,25
+Lowian_Indonesia,Lowian,Indonesia,Eastern and South-Eastern Asia,Tropical,68764.42383,77,27,35.1
+Majenang_Indonesia,Majenang,Indonesia,Eastern and South-Eastern Asia,Tropical,105152.8316,117,51,43.6
+Mandimba_Mozambique,Mandimba,Mozambique,Sub-Saharan Africa,Tropical,71382.99744,29,9,31
+Mariupol_Ukraine,Mariupol,Ukraine,Europe,Temperate,363415.2419,812,397,48.9
+Mazabuka_Zambia,Mazabuka,Zambia,Sub-Saharan Africa,Tropical,76006.75458,69,11,15.9
+Meshginshahr_Iran,Meshginshahr,Iran,Central and Southern Asia,Temperate,72665.98577,62,30,48.4
+Metro_Indonesia,Metro,Indonesia,Eastern and South-Eastern Asia,Tropical,193950.2543,255,53,20.8
+Milagro_Ecuador,Milagro,Ecuador,Latin America and the Caribbean,Tropical,164037.6362,90,41,45.6
+Mkoba_Zimbabwe,Mkoba,Zimbabwe,Sub-Saharan Africa,Tropical,54654.32832,64,11,17.2
+Moirabari_India,Moirabari,India,Central and Southern Asia,Subtropical,497226.8028,1401,140,10
+Mpanda_Tanzania,Mpanda,Tanzania,Sub-Saharan Africa,Tropical,116980.7215,84,6,7.1
+Mpumalanga_South Africa,Mpumalanga,South Africa,Sub-Saharan Africa,Subtropical,99605.69994,136,34,25
+Muar_Malaysia,Muar,Malaysia,Eastern and South-Eastern Asia,Tropical,127386.1714,180,78,43.3
+Muara Bungo_Indonesia,Muara Bungo,Indonesia,Eastern and South-Eastern Asia,Tropical,168081.0878,93,23,24.7
+Muaratewe_Indonesia,Muaratewe,Indonesia,Eastern and South-Eastern Asia,Tropical,72471.87776,38,15,39.5
+Nahariyya_Israel,Nahariyya,Israel,Northern Africa and Western Asia,Subtropical,59379.85531,70,24,34.3
+Nazareth_Israel,Nazareth,Israel,Northern Africa and Western Asia,Subtropical,216268.3497,146,53,36.3
+Nicosia_Northern Cyprus,Nicosia,Northern Cyprus,Northern Africa and Western Asia,Temperate,108410.3227,463,57,12.3
+Pafos_Cyprus,Pafos,Cyprus,Northern Africa and Western Asia,Subtropical,60664.89147,145,72,49.7
+Palangka Raya_Indonesia,Palangka Raya,Indonesia,Eastern and South-Eastern Asia,Tropical,100091.4975,143,41,28.7
+Pangkalan Kerinci_Indonesia,Pangkalan Kerinci,Indonesia,Eastern and South-Eastern Asia,Tropical,126597.8017,68,28,41.2
+Pengzhou_China,Pengzhou,China,Eastern and South-Eastern Asia,Subtropical,190932.5773,153,11,7.2
+Pingtan_China,Pingtan,China,Eastern and South-Eastern Asia,Subtropical,107085.0966,65,29,44.6
+Poncowati_Indonesia,Poncowati,Indonesia,Eastern and South-Eastern Asia,Tropical,131145.28,132,2,1.5
+Pringsewu_Indonesia,Pringsewu,Indonesia,Eastern and South-Eastern Asia,Tropical,86248.759,61,19,31.1
+Puerto Hondo_Ecuador,Puerto Hondo,Ecuador,Latin America and the Caribbean,Tropical,60866.39412,44,9,20.5
+Qingbaijiang_China,Qingbaijiang,China,Eastern and South-Eastern Asia,Subtropical,204636.3435,402,73,18.2
+Rengat_Indonesia,Rengat,Indonesia,Eastern and South-Eastern Asia,Tropical,54160.94463,1259,227,18
+Ryazan_Russia,Ryazan,Russia,Europe,Continental,427329.6715,685,287,41.9
+Saint-André_Réunion,Saint-André,Réunion,Sub-Saharan Africa,Tropical,60621.1399,103,34,33
+Saint-Denis_Réunion,Saint-Denis,Réunion,Sub-Saharan Africa,Tropical,189854.3756,245,104,42.4
+Salinas [Santa Elena]_Ecuador,Salinas [Santa Elena],Ecuador,Latin America and the Caribbean,Tropical,267482.0613,244,103,42.2
+Salvaleón de Higüey_Dominican Republic,Salvaleón de Higüey,Dominican Republic,Latin America and the Caribbean,Tropical,140438.0323,108,21,19.4
+Sampit_Indonesia,Sampit,Indonesia,Eastern and South-Eastern Asia,Tropical,222690.2102,125,58,46.4
+Santo Antônio de Jesus_Brazil,Santo Antônio de Jesus,Brazil,Latin America and the Caribbean,Tropical,78572.05644,68,16,23.5
+Segamat_Malaysia,Segamat,Malaysia,Eastern and South-Eastern Asia,Tropical,58928.7851,87,21,24.1
+Selatpanjang_Indonesia,Selatpanjang,Indonesia,Eastern and South-Eastern Asia,Tropical,147887.5749,69,25,36.2
+Senhor do Bonfim_Brazil,Senhor do Bonfim,Brazil,Latin America and the Caribbean,Tropical,51584.42686,46,5,10.9
+Shefaram_Israel,Shefaram,Israel,Northern Africa and Western Asia,Subtropical,62204.47575,76,6,7.9
+Shifang_China,Shifang,China,Eastern and South-Eastern Asia,Subtropical,102814.2925,94,41,43.6
+St. John's_Canada,St. John's,Canada,Northern America,Temperate,75023.41972,201,94,46.8
+Strovolos [Nicosia]_Cyprus,Strovolos [Nicosia],Cyprus,Northern Africa and Western Asia,Temperate,195002.2433,463,57,12.3
+Tongchuan_China,Tongchuan,China,Eastern and South-Eastern Asia,Subtropical,130606.7724,149,20,13.4
+Tyre_Lebanon,Tyre,Lebanon,Northern Africa and Western Asia,Subtropical,86568.56985,114,47,41.2
+Ulan-Ude_Russia,Ulan-Ude,Russia,Europe,Continental,245015.7896,579,284,49.1
+Umm al-Fahm_Israel,Umm al-Fahm,Israel,Northern Africa and Western Asia,Subtropical,61674.13965,57,15,26.3
+Vinces_Ecuador,Vinces,Ecuador,Latin America and the Caribbean,Tropical,51505.2718,1257,434,34.5
+Vladimir_Russia,Vladimir,Russia,Europe,Continental,227182.4613,329,155,47.1
+Voronezh_Russia,Voronezh,Russia,Europe,Continental,863683.7203,1208,581,48.1
+Wamena_Indonesia,Wamena,Indonesia,Eastern and South-Eastern Asia,Tropical,88100.95016,53,21,39.6
+Wanyuan_China,Wanyuan,China,Eastern and South-Eastern Asia,Subtropical,69809.57066,44,15,34.1
+Youyang_China,Youyang,China,Eastern and South-Eastern Asia,Subtropical,51654.62526,57,6,10.5
+Yuxia_China,Yuxia,China,Eastern and South-Eastern Asia,Subtropical,57657.35923,218,28,12.8
+Zhilkino_Russia,Zhilkino,Russia,Europe,Continental,123758.8951,257,112,43.6

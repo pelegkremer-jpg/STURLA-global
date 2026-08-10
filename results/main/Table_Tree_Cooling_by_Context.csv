@@ -1,0 +1,6 @@
+Context,N_pairs,Mean_cooling_C
+All matched pairs,34,3.02
+With bare,13,4.85
+Without bare,21,1.89
+With water,13,0.08
+Without water,21,4.84

@@ -1,0 +1,8 @@
+Metric,Value
+Cities with >=10 classes,526
+Total city pairs,"135,716"
+Mean Spearman correlation,0.709
+Median Spearman correlation,0.857
+% pairs r > 0.5,80.1%
+% pairs r > 0.8,58.4%
+% pairs r < 0.3,11.9%

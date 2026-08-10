@@ -1,0 +1,13 @@
+Metric,Value
+Total urban cells,"5,156,277"
+Total cities,11214
+Total countries,178
+Total regions,9
+Unique STURLA classes,220
+Classes for 90% coverage,27
+Mean LST (C),37.92
+SD LST (C),6.33
+Min LST (C),0
+Max LST (C),69.6
+Presence threshold,5%
+Resolution (m),500

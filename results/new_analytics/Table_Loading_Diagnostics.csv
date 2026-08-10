@@ -1,0 +1,14 @@
+Metric,Value
+Files loaded,145
+Raw cells,"5,208,524"
+Cell_id duplicates,"4,123"
+NA LST,"48,081"
+Out-of-range LST,41
+Empty class cells removed,2
+Final cells,"5,156,277"
+Final cities,11214
+Final countries,178
+Final regions,9
+Unique STURLA classes,220
+Cities entirely dropped (no valid LST),12
+Cities with <50% valid LST,93

@@ -1,0 +1,6 @@
+scenario,n_classes_kept,n_cities,n_pairs,mean_r,median_r,pct_gt05,pct_gt08,pct_lt03
+Baseline (all classes),84,526,135716,0.709,0.857,80.109,58.378,11.895
+Exclude water-containing (W),52,384,73380,0.65,0.8,75.845,48.997,15.508
+Exclude bare-containing (B),50,416,86222,0.776,0.893,86.645,67.824,7.689
+Exclude water & bare (W or B),30,285,40458,0.746,0.873,85.234,63.624,9.798
+Exclude 3 hottest + 3 coolest classes,78,484,115618,0.678,0.833,78.545,55.768,13.899

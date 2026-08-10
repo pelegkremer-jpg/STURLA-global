@@ -1,0 +1,5 @@
+climate,n_pairs,mean_cooling_C,median_cooling_C,sd_cooling_C,min_cooling_C,max_cooling_C,pct_pairs_practically_significant
+Continental,11,0.24,1.08,2.13,-4.59,2.17,54.55
+Subtropical,27,0.97,1.22,2.55,-4.15,8.38,55.56
+Temperate,19,2.2,2.36,2.06,-2.23,5.75,84.21
+Tropical,27,2.64,1.64,3.46,-1.82,13.05,66.67

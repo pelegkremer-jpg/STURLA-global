@@ -1,0 +1,4 @@
+comparison,n_pairs,mean_effect_C
+H-only vs L-only,2,0.55
+L->LH (matched),1,-2.29
+L->LM (matched),15,0.59

@@ -1,0 +1,10 @@
+effect_type,value,n
+Tree cooling (matched),3.018,34
+Tree cooling (with bare),4.849,13
+Tree cooling (with water),0.079,13
+Highrise vs Lowrise (overall),0.547,2
+L->LH matched,-2.29,1
+L->LM matched,0.585,15
+Cross-city Spearman (mean),0.709,135716
+Cross-city Spearman (median),0.857,135716
+Eta-squared (cell-level),0.358,5153752

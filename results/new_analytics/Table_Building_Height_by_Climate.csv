@@ -1,0 +1,5 @@
+climate,n_H_only_classes,n_L_only_classes,H_vs_L_overall_C,n_LH_pairs,LH_effect_C,n_LM_pairs,LM_effect_C
+Continental,0,14,NA,0,NA,6,1.94
+Subtropical,2,23,1.54,0,NA,13,2.05
+Temperate,1,19,0.05,0,NA,9,0.24
+Tropical,2,26,0.4,1,1.01,13,-1.62

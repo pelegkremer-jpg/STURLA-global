@@ -1,0 +1,10 @@
+region,n_cities,n_cells,mean_LST,sd_LST,n_classes
+Eastern and South-Eastern Asia,2977,1393952,38.6,5.51,203
+Central and Southern Asia,2859,1167312,36.59,5.62,181
+Sub-Saharan Africa,1648,454906,35.82,4.58,174
+Europe,1165,627230,34.62,5.68,180
+Latin America and the Caribbean,1085,394254,35.27,5.58,180
+Northern Africa and Western Asia,1038,423398,43.69,6.45,170
+Northern America,387,629267,41.78,6.66,185
+Australia and New Zealand,44,62687,35.27,4.5,170
+Oceania,11,3271,25.95,5.9,43

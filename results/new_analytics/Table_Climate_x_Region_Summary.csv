@@ -1,0 +1,29 @@
+climate,region,n_cities,n_cells,mean_LST,sd_LST,n_classes
+Continental,Central and Southern Asia,10,3896,37.72,3.32,105
+Continental,Eastern and South-Eastern Asia,2,563,33.56,3.96,68
+Continental,Europe,605,400342,32.25,4.43,165
+Continental,Latin America and the Caribbean,4,668,18.98,5,39
+Continental,Northern America,9,11388,35.06,4.27,100
+Subtropical,Australia and New Zealand,23,36772,36.64,4.54,126
+Subtropical,Central and Southern Asia,1641,717038,37.75,4.78,141
+Subtropical,Eastern and South-Eastern Asia,1159,439408,42.54,4.94,190
+Subtropical,Europe,7,1175,36.91,7.19,77
+Subtropical,Latin America and the Caribbean,199,103122,39.51,5.98,146
+Subtropical,Northern Africa and Western Asia,517,271222,43.8,6.23,157
+Subtropical,Northern America,117,252587,46.39,5.2,159
+Subtropical,Sub-Saharan Africa,95,61770,35.46,4.6,130
+Temperate,Australia and New Zealand,19,25242,33.2,3.59,157
+Temperate,Central and Southern Asia,253,92909,43.37,5.82,116
+Temperate,Eastern and South-Eastern Asia,873,423638,38.72,4.33,193
+Temperate,Europe,553,225713,38.82,5.2,161
+Temperate,Latin America and the Caribbean,33,8080,32.74,5.96,89
+Temperate,Northern Africa and Western Asia,359,115943,43.73,7.26,147
+Temperate,Northern America,261,361803,38.83,5.64,174
+Tropical,Australia and New Zealand,2,673,37.98,2.74,41
+Tropical,Central and Southern Asia,961,353469,32.43,4.1,172
+Tropical,Eastern and South-Eastern Asia,992,530343,35.23,4.5,180
+Tropical,Latin America and the Caribbean,849,282384,33.83,4.46,171
+Tropical,Northern Africa and Western Asia,162,36233,42.75,5.06,102
+Tropical,Northern America,4,3489,35.42,7.55,96
+Tropical,Oceania,11,3271,25.95,5.9,43
+Tropical,Sub-Saharan Africa,1553,393136,35.87,4.58,167

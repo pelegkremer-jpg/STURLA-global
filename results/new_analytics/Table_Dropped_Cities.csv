@@ -1,0 +1,13 @@
+city_id,city_name,country,region,climate,population,n_cells,n_valid_lst,pct_valid
+Apia_Samoa,Apia,Samoa,Oceania,Tropical,60041.65661,1283,0,0
+El Carmen_Ecuador,El Carmen,Ecuador,Latin America and the Caribbean,Tropical,73021.05799,32,0,0
+João Teves_Cabo Verde,João Teves,Cabo Verde,Sub-Saharan Africa,Tropical,161477.1755,116,0,0
+Lautoka_Fiji,Lautoka,Fiji,Oceania,Tropical,53550.44076,99,0,0
+Malé_Maldives,Malé,Maldives,Central and Southern Asia,Tropical,229283.1943,45,0,0
+Mindelo_Cabo Verde,Mindelo,Cabo Verde,Sub-Saharan Africa,Tropical,88273.87923,82,0,0
+Nouméa_New Caledonia,Nouméa,New Caledonia,Oceania,Tropical,153190.4912,260,0,0
+Nuku'alofa_Tonga,Nuku'alofa,Tonga,Oceania,Tropical,51990.7662,1332,0,0
+Papeete_French Polynesia,Papeete,French Polynesia,Oceania,Tropical,109747.1257,195,0,0
+Port Louis_Mauritius,Port Louis,Mauritius,Sub-Saharan Africa,Tropical,557430.5551,608,0,0
+Port Vila_Vanuatu,Port Vila,Vanuatu,Oceania,Tropical,72613.04782,97,0,0
+Suva_Fiji,Suva,Fiji,Oceania,Tropical,242909.9953,347,0,0

@@ -14,6 +14,13 @@
 #'   4. 05_figures.R                 - main and extended-data figures
 #'   5. 06_sensitivity.R             - resolution and threshold sensitivity
 #'   6. 07_water_aridity_figure.R    - Supplementary Fig 5
+#'   7. 08_revision_threshold_global.R    - threshold sensitivity, all cities
+#'                                          (Supplementary Table 9)
+#'   8. 09_revision_strongsignal.R        - consistency excluding strong-signal
+#'                                          classes (Supplementary Table 10)
+#'   9. 10_revision_representativeness.R  - sensitivity-subset representativeness
+#'                                          (Supplementary Table 8)
+#'  10. 11_revision_suppfig2.R            - Supplementary Fig 2
 #'
 #' Run from the project root:
 #'   Rscript R/00_run_all.R
@@ -36,6 +43,10 @@ source(file.path(script_dir, "04_climate_stratification.R"))
 source(file.path(script_dir, "05_figures.R"))
 source(file.path(script_dir, "06_sensitivity.R"))
 source(file.path(script_dir, "07_water_aridity_figure.R"))
+source(file.path(script_dir, "08_revision_threshold_global.R"))
+source(file.path(script_dir, "09_revision_strongsignal.R"))
+source(file.path(script_dir, "10_revision_representativeness.R"))
+source(file.path(script_dir, "11_revision_suppfig2.R"))
 
 t1 <- Sys.time()
 elapsed <- round(as.numeric(difftime(t1, t0, units = "mins")), 1)

@@ -1,0 +1,5 @@
+climate,n_cities,mean_shannon,sd_shannon,mean_simpson,mean_evenness,mean_richness
+Continental,630,1.924,0.463,0.734,0.62,26
+Subtropical,3835,2.059,0.564,0.787,0.727,21.7
+Temperate,2376,2.15,0.519,0.796,0.709,25.9
+Tropical,4551,1.747,0.505,0.725,0.708,15.5

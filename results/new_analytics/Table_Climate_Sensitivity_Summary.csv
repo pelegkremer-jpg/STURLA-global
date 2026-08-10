@@ -1,0 +1,5 @@
+climate,tree_pairs,tree_cooling_mean,tree_cooling_pct_practically_sig,H_vs_L_overall_C,LH_effect_C,LM_effect_C
+Continental,11,0.24,54.55,NA,NA,1.94
+Subtropical,27,0.97,55.56,1.54,NA,2.05
+Temperate,19,2.2,84.21,0.05,NA,0.24
+Tropical,27,2.64,66.67,0.4,1.01,-1.62

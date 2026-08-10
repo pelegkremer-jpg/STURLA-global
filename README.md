@@ -1,8 +1,8 @@
 # STURLA Global
 
-Companion code for the manuscript:
+Companion code and data for the article:
 
-> Kremer, P. *Scaling urban structure-temperature analysis: Global application of the STURLA classification to 11,214 urban areas.* Manuscript under review.
+> Kremer, P. (2026). *Scaling urban structure-temperature analysis: Global application of the STURLA classification to 11,214 urban areas.* Urban Climate. <https://doi.org/10.1016/j.uclim.2026.103096>
 
 This repository contains the Google Earth Engine processing script and R analysis pipeline used to apply the **STURLA** (Structure of Urban Landscapes) classification to global urban areas and quantify class-level land surface temperature signatures.
 
@@ -25,12 +25,25 @@ The pipeline has two stages:
 │   ├── 04_climate_stratification.R   tree + height effects by climate
 │   ├── 05_figures.R                  Figs 1-5 + Extended Figs 1-4
 │   ├── 06_sensitivity.R              resolution + threshold sensitivity
-│   └── 07_water_aridity_figure.R     Supplementary Fig 5
+│   ├── 07_water_aridity_figure.R     Supplementary Fig 5
+│   ├── 08_revision_threshold_global.R    threshold sensitivity, all 11,214 cities (Supp Table 9)
+│   ├── 09_revision_strongsignal.R        consistency excluding strong-signal classes (Supp Table 10)
+│   ├── 10_revision_representativeness.R  sensitivity-subset representativeness (Supp Table 8)
+│   └── 11_revision_suppfig2.R            Supplementary Fig 2
 ├── data/                             user-provided inputs (see below)
-├── output/                           created by R scripts
+├── output/                           created by R scripts (not committed)
+├── results/                          released processed outputs of the published analysis
 ├── LICENSE                           MIT
 └── CITATION.cff                      machine-readable citation metadata
 ```
+
+The `results/` folder contains the processed tables and figures underlying the
+published article, including the urban-area-level dataset
+(`results/supplementary/Table_City_Diversity_with_Aridity.csv`); see
+[results/README.md](results/README.md) for a map from files to manuscript
+tables and figures. Scripts `08`-`11` were added during peer review to address
+reviewer requests (global threshold sensitivity, strong-signal exclusion, and
+sensitivity-subset representativeness).
 
 ## Requirements
 
@@ -123,12 +136,14 @@ Outputs are written to `output/`:
 | Water cooling in arid climates | 9.6°C | `07_water_aridity_figure.R` |
 | Water cooling in humid climates | 3.4°C | `07_water_aridity_figure.R` |
 | W × aridity interaction β | 4.10 | `02_main_analysis.R` |
+| Highrise matched pair (PL vs PLH) | 2.3°C cooler with highrise | `02_main_analysis.R` |
+| Midrise matched pairs (L→LM, n=15) | +0.6°C | `02_main_analysis.R` |
 
 ## Data sources (all public)
 
 - **ESA WorldCover 2021 v200**: land cover. Zanaga et al. (2022). <https://worldcover2021.esa.int>
 - **GHS-BUILT-C R2023A (2018)**: building characteristics, 10 m. Pesaresi & Politis (2023). <https://ghsl.jrc.ec.europa.eu>
-- **GHS-SMOD R2023A (2020)**: settlement model. Schiavina et al. (2022). <https://ghsl.jrc.ec.europa.eu>
+- **GHS-SMOD R2022A (2020 epoch)**: settlement model. Schiavina et al. (2022). <https://ghsl.jrc.ec.europa.eu>
 - **GHS-UCDB R2019A**: urban centre database. Florczyk et al. (2019). <https://ghsl.jrc.ec.europa.eu>
 - **Landsat 8/9 Collection 2 Level-2**: surface temperature, 30 m delivered. USGS EROS Center (2020).
 - **CGIAR Global Aridity Index v3**: aridity. Zomer et al. (2022).

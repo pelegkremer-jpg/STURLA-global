@@ -1,0 +1,21 @@
+climate,context,n_pairs,mean_cooling_C,sd_cooling_C
+Continental,All matched,11,0.24,2.13
+Continental,With bare,1,1.08,NA
+Continental,Without bare,10,0.15,2.23
+Continental,With water,4,-2.05,1.94
+Continental,Without water,7,1.54,0.47
+Subtropical,All matched,27,0.97,2.55
+Subtropical,With bare,10,1.8,3.44
+Subtropical,Without bare,17,0.48,1.8
+Subtropical,With water,8,-1.61,1.69
+Subtropical,Without water,19,2.06,2.02
+Temperate,All matched,19,2.2,2.06
+Temperate,With bare,5,2.51,1.38
+Temperate,Without bare,14,2.09,2.29
+Temperate,With water,5,0.61,2.6
+Temperate,Without water,14,2.76,1.58
+Tropical,All matched,27,2.64,3.46
+Tropical,With bare,10,4.15,4.34
+Tropical,Without bare,17,1.75,2.56
+Tropical,With water,9,-0.02,1.28
+Tropical,Without water,18,3.97,3.44
