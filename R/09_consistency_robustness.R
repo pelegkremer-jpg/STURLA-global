@@ -1,9 +1,8 @@
 #' ============================================================================
-#' REVISION 1 - Cross-city consistency after excluding strong-signal classes
-#' Reviewer 3: "Could the high Spearman correlations be driven primarily by a
+#' Cross-city consistency after excluding strong-signal classes
+#' Tests whether the high cross-city Spearman correlations are driven by a
 #' small number of common classes with strong thermal signals (water = cool,
-#' bare/paved = warm)? Test whether consistency persists after excluding
-#' strong-signal classes such as water- and bare-surface classes."
+#' bare/paved = warm).
 #'
 #' Reproduces the baseline cross-city Spearman consistency, then recomputes it
 #' after removing (a) water-containing classes, (b) bare-containing classes,
@@ -15,7 +14,7 @@
 
 suppressPackageStartupMessages({ library(tidyverse) })
 
-out_dir <- "output/revision1"
+out_dir <- "output/robustness"
 dir.create(out_dir, showWarnings = FALSE, recursive = TRUE)
 
 cfg <- list(min_cells_per_city_class = 30,

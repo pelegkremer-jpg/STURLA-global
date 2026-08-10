@@ -13,7 +13,7 @@ full pipeline.
 | `building_heights/` | Matched-pair tables for tree, midrise, and highrise effects | Section 3.5, Supplementary Tables 3-4 |
 | `new_analytics/` | Climate-stratified tree and height effects, regional consistency, QA tables (dropped cities, partial coverage) | Section 3.5.1, Supplementary Tables 5-7 |
 | `extended/` | Extended Data figures | Supplementary Figs. 1-4, 6 |
-| `revision1/` | Revision analyses: global threshold sensitivity, strong-signal exclusion, subset representativeness | Supplementary Tables 8-10, Supplementary Fig. 2 |
+| `robustness/` | Global threshold sensitivity, strong-signal exclusion, subset representativeness | Supplementary Tables 8-10, Supplementary Fig. 2 |
 
 Key urban-area-level dataset: `supplementary/Table_City_Diversity_with_Aridity.csv`
 (one row per urban area: region, climate, population, diversity metrics,

@@ -1,8 +1,5 @@
 #' ============================================================================
-#' REVISION 1 - Representativeness of the sensitivity-subset cities
-#' Reviewer 3: "selection criteria for these cities should be described and their
-#' representativeness demonstrated w.r.t. city size, region, climate, morphology."
-#'
+#' Representativeness of the sensitivity-subset cities
 #' Compares the sensitivity-subset cities against the full global set on:
 #'   region, climate, population (size), morphology (component fractions),
 #'   thermal level (mean LST), and structural richness.
@@ -17,7 +14,7 @@ suppressPackageStartupMessages({
   library(vroom)
 })
 
-out_dir <- "output/revision1"
+out_dir <- "output/robustness"
 dir.create(out_dir, showWarnings = FALSE, recursive = TRUE)
 
 strip_bom <- function(x) if (is.character(x)) gsub("﻿", "", x) else x

@@ -1,9 +1,9 @@
 #' ============================================================================
-#' REVISION 1 - Threshold sensitivity on the FULL global dataset (11,214 cities)
-#' Reviewer 3 concern: sensitivity based on only 44 cities. Threshold sensitivity
-#' does NOT require GEE re-export: the cleaned data stores per-cell cover
-#' fractions at 500 m, so class membership can be recomputed at any presence
-#' threshold locally. This extends threshold sensitivity from 44 -> all cities.
+#' Threshold sensitivity on the FULL global dataset (11,214 cities)
+#' Threshold sensitivity does NOT require GEE re-export: the cleaned data
+#' stores per-cell cover fractions at 500 m, so class membership can be
+#' recomputed at any presence threshold locally, extending threshold
+#' sensitivity from the 44-city subset (06_sensitivity.R) to all cities.
 #' (Resolution sensitivity still needs GEE re-aggregation; not done here.)
 #'
 #' Run after 01_load_clean.R (requires output/df_clean.rds).
@@ -12,7 +12,7 @@
 
 suppressPackageStartupMessages({ library(tidyverse) })
 
-out_dir <- "output/revision1"
+out_dir <- "output/robustness"
 dir.create(out_dir, showWarnings = FALSE, recursive = TRUE)
 
 df <- readRDS("output/df_clean.rds")

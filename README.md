@@ -26,10 +26,10 @@ The pipeline has two stages:
 │   ├── 05_figures.R                  Figs 1-5 + Extended Figs 1-4
 │   ├── 06_sensitivity.R              resolution + threshold sensitivity
 │   ├── 07_water_aridity_figure.R     Supplementary Fig 5
-│   ├── 08_revision_threshold_global.R    threshold sensitivity, all 11,214 cities (Supp Table 9)
-│   ├── 09_revision_strongsignal.R        consistency excluding strong-signal classes (Supp Table 10)
-│   ├── 10_revision_representativeness.R  sensitivity-subset representativeness (Supp Table 8)
-│   └── 11_revision_suppfig2.R            Supplementary Fig 2
+│   ├── 08_threshold_sensitivity_global.R    threshold sensitivity, all 11,214 cities (Supp Table 9)
+│   ├── 09_consistency_robustness.R          consistency excluding strong-signal classes (Supp Table 10)
+│   ├── 10_subset_representativeness.R       sensitivity-subset representativeness (Supp Table 8)
+│   └── 11_threshold_sensitivity_figure.R    Supplementary Fig 2
 ├── data/                             user-provided inputs (see below)
 ├── output/                           created by R scripts (not committed)
 ├── results/                          released processed outputs of the published analysis
@@ -41,9 +41,7 @@ The `results/` folder contains the processed tables and figures underlying the
 published article, including the urban-area-level dataset
 (`results/supplementary/Table_City_Diversity_with_Aridity.csv`); see
 [results/README.md](results/README.md) for a map from files to manuscript
-tables and figures. Scripts `08`-`11` were added during peer review to address
-reviewer requests (global threshold sensitivity, strong-signal exclusion, and
-sensitivity-subset representativeness).
+tables and figures.
 
 ## Requirements
 

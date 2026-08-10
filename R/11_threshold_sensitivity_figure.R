@@ -1,9 +1,10 @@
 #' ============================================================================
-#' REVISION 1 - Supplementary Fig 2 (threshold sensitivity, all 11,214 cities)
+#' Supplementary Fig 2 (threshold sensitivity, all 11,214 cities)
 #' Plots class count and tree cooling against the presence threshold using the
-#' global threshold-sensitivity table produced by 08_revision_threshold_global.R.
+#' global threshold-sensitivity table produced by
+#' 08_threshold_sensitivity_global.R.
 #'
-#' Run after 08_revision_threshold_global.R.
+#' Run after 08_threshold_sensitivity_global.R.
 #' ============================================================================
 
 suppressPackageStartupMessages({
@@ -19,7 +20,7 @@ theme_pub <- function() {
           plot.title = element_text(face = "bold", size = 11))
 }
 
-d <- read_csv("output/revision1/Table_Threshold_Sensitivity_GLOBAL.csv",
+d <- read_csv("output/robustness/Table_Threshold_Sensitivity_GLOBAL.csv",
               show_col_types = FALSE)
 
 main_tree_cooling <- 3.0  # global 5% value
@@ -51,7 +52,7 @@ fig <- f_a / f_b +
   plot_annotation(tag_levels = "a",
                   title = "Sensitivity to component-presence threshold (all 11,214 urban areas)")
 
-out <- "output/revision1/SuppFig2_Threshold_Sensitivity_global.png"
+out <- "output/robustness/SuppFig2_Threshold_Sensitivity_global.png"
 ggsave(out, fig, width = 8, height = 8, dpi = 300)
 cat("wrote", out, "\n")
 print(d)
